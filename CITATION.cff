@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Sentinel: A Federated, Differentially Private System for On-Device Health Anomaly Detection"
+authors:
+  - name: "Sentinel project contributors"
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/sahadeeptanshu100-tech/sentinel-privacy-health"
+keywords:
+  - federated learning
+  - differential privacy
+  - anomaly detection
+  - syndromic surveillance
