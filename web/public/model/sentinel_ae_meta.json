@@ -1,0 +1,55 @@
+{
+  "window": 14,
+  "features": [
+    "resting_hr",
+    "sleep_hours",
+    "temp_c",
+    "cough_count",
+    "sore_throat",
+    "fatigue"
+  ],
+  "n_features": 6,
+  "calibration_days": 21,
+  "sd_floor": [
+    1.0,
+    0.25,
+    0.05,
+    0.5,
+    0.4,
+    0.4
+  ],
+  "clip_z": 8.0,
+  "recency_weights": [
+    0.00292651797644794,
+    0.004180740099400282,
+    0.005972485989332199,
+    0.00853212270885706,
+    0.012188746593892574,
+    0.017412496730685234,
+    0.024874994531273842,
+    0.03553570806980133,
+    0.050765298306941986,
+    0.07252185046672821,
+    0.10360265523195267,
+    0.14800378680229187,
+    0.2114339917898178,
+    0.30204856395721436
+  ],
+  "threshold_k": 2.75,
+  "threshold_rule": "score > mean(healthy) + k * sd(healthy)",
+  "input_name": "window",
+  "output_name": "anomaly_score",
+  "input_shape": [
+    "batch",
+    6,
+    14
+  ],
+  "opset": 17,
+  "parity": {
+    "n_compared": 256,
+    "max_abs_diff": 2.86102294921875e-06,
+    "mean_abs_diff": 9.837094694375992e-08,
+    "max_rel_diff": 3.847365803721914e-07
+  },
+  "note": "Normalisation, thresholding and scoring all happen client-side. The server never receives any field described in this file."
+}
