@@ -14,7 +14,7 @@ suite whose controls are run before any accuracy claim is made.
 | `paper/` | The research paper (Markdown, and PDF), the architecture figure, and the reference list |
 | `slides/` | 11-slide presentation (`.pptx`, with speaker notes) and the script that builds it |
 | `data/` | The three synthetic cohorts used in the paper as CSV (seeds 7, 8, 9; ~16,000 rows each) and the exporter |
-| `results/` | Every benchmark output as JSON, the trained weights (as exact text and as `.pt`), and figures |
+| `results/` | Every benchmark output as JSON, the trained model weights (`global_model.pt`), and figures |
 | `ml/` | Data generator, model, privacy accountant, federated training, ONNX export, benchmarks |
 | `server/` | FastAPI aggregation server with WebSocket coordination |
 | `web/` | Browser app (log, score, contribute) and the community dashboard |
@@ -241,11 +241,9 @@ the map, seed several zones then POST `/api/signal/aggregate`.
 
 ### Rebuilding the binary files
 
-To keep the repository diffable, some binary files are rebuilt from text
-sources rather than edited directly:
+Some binary files are generated from the code and data in this repository:
 
 ```bash
-python -m ml.rebuild_model_files      # results/global_model.pt from the exact-text weights
 python -m ml.export_onnx --weights results/global_model.pt --out-dir web/public/model --threshold-k 2.75
 python web/public/make_icons.py       # app icons
 python -m ml.benchmarks.plots         # results/figures/*.png from results/*.json

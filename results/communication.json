@@ -1,0 +1,70 @@
+{
+  "model": {
+    "parameters": 5322,
+    "fp32_bytes": 21288,
+    "fp16_bytes": 10644,
+    "fp32_kb": 20.79,
+    "fp16_kb": 10.39
+  },
+  "compression": [
+    {
+      "format": "fp32 (baseline)",
+      "bytes": 21288,
+      "kb": 20.79,
+      "max_abs_error": 0.0
+    },
+    {
+      "format": "fp16",
+      "bytes": 10644,
+      "kb": 10.39,
+      "max_abs_error": 0.00012201070785522461
+    },
+    {
+      "format": "int8 (per-tensor scale)",
+      "bytes": 5326,
+      "kb": 5.2,
+      "max_abs_error": 0.0019655749201774597
+    }
+  ],
+  "local_training": {
+    "local_epochs": 3,
+    "reps": 5,
+    "mean_windows_per_client": 94.8,
+    "train_ms_mean": 353.2,
+    "train_ms_p50": 64.7,
+    "train_ms_p95": 1241.8,
+    "uplink_bytes": 10644
+  },
+  "inference": [
+    {
+      "batch": 1,
+      "latency_ms": 0.328,
+      "per_window_ms": 0.3278
+    },
+    {
+      "batch": 8,
+      "latency_ms": 0.866,
+      "per_window_ms": 0.1083
+    },
+    {
+      "batch": 32,
+      "latency_ms": 1.02,
+      "per_window_ms": 0.0319
+    },
+    {
+      "batch": 128,
+      "latency_ms": 1.514,
+      "per_window_ms": 0.0118
+    }
+  ],
+  "budget": {
+    "params": 5322,
+    "uplink_kb_per_client_round": 10.39,
+    "downlink_kb_per_client_round": 10.39,
+    "total_kb_per_client_round": 20.79,
+    "server_mb_per_round": 0.609,
+    "campaign_mb_server": 18.27,
+    "client_kb_per_month_daily_rounds": 623.7
+  },
+  "platform": "server CPU reference; see web/bench.js for in-browser figures"
+}
