@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 424" role="img" aria-label="Raw health data never crosses the device boundary" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="arch-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#8a94a3"/>
+    </marker>
+  </defs>
+  <rect width="760" height="424" fill="#ffffff"/>
+  <text x="24" y="28" font-size="15" font-weight="600" fill="#1b1f27">Raw health data never crosses the boundary</text>
+  <line x1="362" y1="50" x2="362" y2="392" stroke="#1f77a8" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="362" y="406" text-anchor="middle" font-size="11.5" fill="#5a6575">device boundary</text>
+  <rect x="24" y="58" width="312" height="298" rx="8" fill="#f1f3f6" stroke="#8a94a3" stroke-width="1.25"/>
+  <text x="38" y="80" font-weight="600" fill="#1b1f27">On the device, and only here</text>
+  <rect x="38" y="96" width="284" height="40" rx="8" fill="none" stroke="#8a94a3" stroke-width="1.25"/>
+  <text x="52" y="120" fill="#1b1f27">Daily log, 6 features, in IndexedDB</text>
+  <rect x="38" y="148" width="284" height="40" rx="8" fill="none" stroke="#8a94a3" stroke-width="1.25"/>
+  <text x="52" y="172" fill="#1b1f27">Normalised to own baseline</text>
+  <rect x="38" y="200" width="284" height="40" rx="8" fill="none" stroke="#8a94a3" stroke-width="1.25"/>
+  <text x="52" y="224" fill="#1b1f27">Autoencoder score + threshold</text>
+  <rect x="38" y="252" width="284" height="88" rx="8" fill="none" stroke="#8a94a3" stroke-width="1.25"/>
+  <text x="52" y="276" font-weight="600" fill="#1b1f27">Privacy steps on device</text>
+  <text x="52" y="294" font-size="11.5" fill="#5a6575">Clip to L2 limit, add Gaussian noise</text>
+  <text x="52" y="310" font-size="11.5" fill="#5a6575">Quantise the delta to FP16</text>
+  <text x="52" y="326" font-size="11.5" fill="#5a6575">Randomise the daily anomaly bit</text>
+  <g fill="none" stroke="#8a94a3" stroke-width="1.25">
+    <path d="M322 284H368V168H394" marker-end="url(#arch-arrow)"/>
+    <path d="M322 320H378V264H394" marker-end="url(#arch-arrow)"/>
+    <path d="M565 292V324" marker-end="url(#arch-arrow)"/>
+    <path d="M500 140V50H180V58" marker-end="url(#arch-arrow)" stroke-dasharray="5 4"/>
+  </g>
+  <text x="470" y="44" text-anchor="middle" font-size="11.5" fill="#5a6575">global weights broadcast back</text>
+  <rect x="394" y="140" width="342" height="56" rx="8" fill="none" stroke="#8a94a3" stroke-width="1.25"/>
+  <text x="408" y="164" font-weight="600" fill="#1b1f27">Federated averaging</text>
+  <text x="408" y="182" font-size="11.5" fill="#5a6575">receives a 10.4 KB noised delta per client</text>
+  <rect x="394" y="236" width="342" height="56" rx="8" fill="none" stroke="#8a94a3" stroke-width="1.25"/>
+  <text x="408" y="260" font-weight="600" fill="#1b1f27">Randomised-response aggregation</text>
+  <text x="408" y="278" font-size="11.5" fill="#5a6575">one deniable bit per device per day</text>
+  <rect x="394" y="324" width="342" height="56" rx="8" fill="none" stroke="#8a94a3" stroke-width="1.25"/>
+  <text x="408" y="348" font-weight="600" fill="#1b1f27">Community zone risk map</text>
+  <text x="408" y="366" font-size="11.5" fill="#5a6575">zones under 25 reports are suppressed</text>
+</svg>
