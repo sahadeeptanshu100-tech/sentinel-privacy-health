@@ -1,6 +1,6 @@
 # Sentinel: A Federated, Differentially Private System for On-Device Health Anomaly Detection
 
-Nov 21, 2026
+Nov 21, 2026 · Deeptanshu Saha
 
 On our first synthetic cohort the trained federated autoencoder scored F1 0.845 — and so did the same network with random, untrained weights (0.845) and a three-line arithmetic detector with no model at all (0.842). Rebuilding the cohort with realistic non-illness confounders collapsed both controls to 0.424–0.428 while the trained model held at 0.642, a margin of +0.214 F1. Across the privacy sweep, per-message local differential privacy never exceeded F1 0.251 at any budget tested, while distributed DP recovered essentially full utility (0.602 against 0.605 unprotected) at ε = 10.
 
